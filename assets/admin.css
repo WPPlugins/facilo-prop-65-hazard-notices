@@ -1,0 +1,178 @@
+/* Prop 65 Warnings: admin screens. Everything sits under .p65w-admin. */
+@font-face{font-family:"P65W Bricolage";src:url(fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"P65W Hanken";src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+.p65w-admin{--cream:#FBF4E8;--ink:#201A14;--terra:#C8452A;--clay:#F1DFC6;--line:#E7D8C1;--soft:#5F5245;--field:#FFFCF6;margin:0 0 0 -20px;color:var(--ink);font:400 15px/1.5 "P65W Hanken",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--cream);min-height:calc(100vh - 32px)}
+.p65w-admin *{box-sizing:border-box}
+.p65w-admin .p65w-page{padding:30px 32px 40px;max-width:1206px}
+.p65w-admin .p65w-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.p65w-admin h1{margin:0;padding:0;font:800 54px/1 "P65W Bricolage",sans-serif;letter-spacing:-.025em;color:var(--ink)}
+.p65w-admin .p65w-lead{margin:10px 0 0;font-size:17px;color:var(--soft)}
+.p65w-admin .p65w-tabs{display:flex;flex-wrap:wrap;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px}
+.p65w-admin .p65w-tabs a{padding:7px 15px;border-radius:999px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none}
+.p65w-admin .p65w-tabs a:hover{background:var(--clay)}
+.p65w-admin .p65w-tabs a.cur{background:var(--ink);color:var(--cream)}
+.p65w-admin .p65w-tabs a:focus{box-shadow:0 0 0 2px var(--terra);outline:0}
+.p65w-admin h2{margin:0 0 14px;font:700 25px/1.15 "P65W Bricolage",sans-serif;color:var(--ink)}
+.p65w-admin h3{margin:0 0 6px;font:700 19px/1.2 "P65W Bricolage",sans-serif}
+.p65w-admin a{color:var(--terra)}
+.p65w-admin .p65w-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:24px;margin-bottom:22px}
+.p65w-admin .p65w-msg{background:#fff;border:1px solid var(--line);border-left:5px solid #2f7d4f;border-radius:14px;padding:12px 16px;margin:0 0 18px;font-weight:600}
+.p65w-admin .p65w-msg--err{border-left-color:var(--terra)}
+.p65w-admin .p65w-note{margin-top:18px;color:var(--soft);font-size:14px}
+.p65w-admin .p65w-muted{color:var(--soft)}
+.p65w-admin .p65w-btn{display:inline-block;background:var(--terra);color:#fff;border:0;border-radius:14px;padding:11px 20px;font:700 15px "P65W Hanken",sans-serif;text-decoration:none;cursor:pointer}
+.p65w-admin .p65w-btn:hover,.p65w-admin .p65w-btn:focus{background:#A5361F;color:#fff}
+.p65w-admin .p65w-btn--sm{padding:8px 16px;font-size:14px}
+.p65w-admin .p65w-btn--ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.p65w-admin .p65w-btn--ghost:hover,.p65w-admin .p65w-btn--ghost:focus{background:var(--clay);color:var(--ink)}
+.p65w-admin .p65w-btn--danger{background:#9b2c17}
+.p65w-admin .p65w-empty{text-align:center;padding:48px 24px}
+.p65w-admin .p65w-empty p{max-width:520px;margin:0 auto 20px;color:var(--soft);font-size:16px}
+.p65w-admin .p65w-empty-sym{width:64px;height:auto;margin:0 auto 14px;display:block;color:var(--terra)}
+.p65w-admin .p65w-stats{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.p65w-admin .p65w-stats span{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+.p65w-admin .p65w-stats b{font-family:"P65W Bricolage",sans-serif;font-size:17px;margin-right:2px}
+.p65w-admin .p65w-stats .p65w-btn{margin-left:auto}
+.p65w-admin .p65w-list{display:grid;gap:12px;margin-bottom:22px}
+.p65w-admin .p65w-wcard{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.p65w-admin .p65w-wcard-main{flex:1;min-width:0}
+.p65w-admin .p65w-wcard h3 a{color:var(--ink);text-decoration:none}
+.p65w-admin .p65w-wcard-text{margin:0 0 6px;color:var(--ink);font-size:14px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.p65w-admin .p65w-wcard-meta{margin:0;color:var(--soft);font-size:13px}
+.p65w-admin .p65w-wcard-act{display:flex;align-items:center;gap:14px;flex:none}
+.p65w-admin .p65w-del{color:#9b2c17;font-weight:600;font-size:14px}
+.p65w-admin .p65w-grid{display:grid;grid-template-columns:400px minmax(0,1fr);gap:22px;align-items:start}
+.p65w-admin .p65w-form{background:#fff;border-radius:26px;padding:24px;border:1px solid var(--line)}
+.p65w-admin .p65w-f{margin:0 0 17px;padding:0;border:0;min-width:0}
+.p65w-admin .p65w-f>label:not(.p65w-opt),.p65w-admin .p65w-f .l{display:block;font-weight:700;font-size:14px;margin:0 0 6px;padding:0;color:var(--ink)}
+.p65w-admin .p65w-f small{display:block;margin-top:6px;font-size:13px;line-height:1.4;color:var(--soft)}
+.p65w-admin .p65w-sub{font-size:13px;font-weight:600;color:var(--soft);margin:4px 0 6px}
+.p65w-admin .p65w-form input[type=text],.p65w-admin .p65w-form input[type=search],.p65w-admin .p65w-form select,.p65w-admin .p65w-form textarea{width:100%;max-width:none;border:1.5px solid var(--line);border-radius:12px;background:var(--field);padding:9px 12px;font:inherit;font-size:15px;color:var(--ink);box-shadow:none;min-height:42px}
+.p65w-admin .p65w-form select{padding-right:30px}
+.p65w-admin .p65w-form input:focus,.p65w-admin .p65w-form select:focus,.p65w-admin .p65w-form textarea:focus{outline:2px solid var(--terra);outline-offset:1px;border-color:var(--terra);box-shadow:none}
+.p65w-admin .p65w-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.p65w-admin .p65w-seg label,.p65w-admin .p65w-pills label,.p65w-admin .p65w-presets label{position:relative;margin:0}
+.p65w-admin .p65w-seg input,.p65w-admin .p65w-pills input,.p65w-admin .p65w-presets input,.p65w-admin .p65w-opt input{position:absolute;opacity:0;width:1px;height:1px;min-width:0;min-height:0;margin:0;padding:0;border:0;clip-path:inset(50%)}
+.p65w-admin .p65w-seg span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 10px;border:1.5px solid var(--line);border-radius:12px;font-weight:600;font-size:14px;line-height:1.25;cursor:pointer;background:var(--field)}
+.p65w-admin .p65w-seg input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.p65w-admin .p65w-seg input:focus-visible+span,.p65w-admin .p65w-pills input:focus-visible+span,.p65w-admin .p65w-presets input:focus-visible+span,.p65w-admin .p65w-opt input:focus-visible~span{outline:2px solid var(--terra);outline-offset:2px}
+.p65w-admin .p65w-opt{display:block;margin:0 0 7px;padding:11px 13px 11px 42px;border:1.5px solid var(--line);border-radius:14px;background:var(--field);cursor:pointer;position:relative}
+.p65w-admin .p65w-opt::before{content:"";position:absolute;left:13px;top:12px;width:18px;height:18px;border-radius:50%;border:2px solid var(--line);background:#fff;box-sizing:border-box}
+.p65w-admin .p65w-opt>span{display:block}
+.p65w-admin .p65w-opt b{display:block;font-size:14px}
+.p65w-admin .p65w-opt span span{display:block;font-size:13px;color:var(--soft);line-height:1.35;margin-top:2px}
+.p65w-admin .p65w-opt.on{border-color:var(--terra);background:#FFF3EC}
+.p65w-admin .p65w-opt.on::before{border:5px solid var(--terra)}
+.p65w-admin .p65w-opt.tight{padding:9px 13px 9px 42px}
+.p65w-admin .p65w-opt.tight::before{top:10px}
+.p65w-admin .p65w-cards .p65w-linkwrap{display:block;margin:3px 0 0}
+.p65w-admin .p65w-check{display:flex!important;gap:8px;align-items:flex-start;font-weight:600!important;margin-top:8px!important}
+.p65w-admin .p65w-check input{margin:3px 0 0}
+.p65w-admin .p65w-more summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--terra);margin-bottom:8px}
+.p65w-admin .p65w-pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.p65w-admin .p65w-pills span{display:inline-block;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:600;font-size:14px;cursor:pointer;background:var(--field)}
+.p65w-admin .p65w-pills span b{font-weight:700;color:var(--soft);margin-left:3px}
+.p65w-admin .p65w-pills input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.p65w-admin .p65w-pills input:checked+span b{color:var(--clay)}
+.p65w-admin .p65w-tokens{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.p65w-admin .p65w-token{display:inline-flex;align-items:center;gap:4px;background:var(--clay);border-radius:999px;padding:4px 6px 4px 12px;font-size:13px;font-weight:600}
+.p65w-admin .p65w-x{border:0;background:transparent;font-size:16px;line-height:1;cursor:pointer;color:var(--ink);padding:2px 5px;border-radius:50%}
+.p65w-admin .p65w-x:hover,.p65w-admin .p65w-x:focus{background:#fff}
+.p65w-admin .p65w-results{margin:4px 0 0;padding:4px;list-style:none;border:1.5px solid var(--line);border-radius:12px;background:#fff;max-height:220px;overflow:auto}
+.p65w-admin .p65w-results li{margin:0}
+.p65w-admin .p65w-results button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;border-radius:8px;font:inherit;font-size:14px;cursor:pointer}
+.p65w-admin .p65w-results button:hover,.p65w-admin .p65w-results button:focus{background:var(--clay)}
+.p65w-admin .p65w-error{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#FDE8E1;color:#8a2512;font-weight:600;font-size:14px}
+.p65w-admin .p65w-save{display:block;width:100%;background:var(--terra);color:#fff;border:0;border-radius:14px;padding:14px;font:700 16px "P65W Hanken",sans-serif;cursor:pointer}
+.p65w-admin .p65w-save:hover,.p65w-admin .p65w-save:focus{background:#A5361F}
+.p65w-admin .p65w-save:disabled{opacity:.55;cursor:not-allowed}
+.p65w-admin .p65w-side{position:sticky;top:48px;min-width:0}
+.p65w-admin .p65w-stage{background:linear-gradient(160deg,#E2714F 0%,#C8452A 62%,#A5361F 100%);border-radius:30px;padding:20px 22px 22px;color:#fff;margin-bottom:22px}
+.p65w-admin .p65w-stagehead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.p65w-admin .p65w-stagehead b{font:800 27px/1.1 "P65W Bricolage",sans-serif;color:#fff}
+.p65w-admin .p65w-picker{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.17);border-radius:999px;padding:4px 6px 4px 14px;font-weight:600;font-size:13px;color:#fff}
+.p65w-admin .p65w-picker select{border:0;border-radius:999px;background:#fff;color:var(--ink);font-size:13px;font-weight:600;padding:4px 28px 4px 10px;min-height:30px;max-width:220px}
+.p65w-admin .p65w-browser{background:#fff;color:#1b1b1b;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(60,20,8,.3)}
+.p65w-admin .p65w-chrome{height:34px;background:#F4EFE7;display:flex;align-items:center;gap:6px;padding:0 12px}
+.p65w-admin .p65w-chrome i{width:10px;height:10px;border-radius:50%;background:#DDD3C4}
+.p65w-admin .p65w-chrome span{margin-left:10px;background:#fff;border-radius:999px;padding:3px 12px;font-size:12px;color:#6b6157;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%}
+.p65w-admin .p65w-shopnav{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1px solid #eee;font-size:13px}
+.p65w-admin .p65w-shopnav b{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px}
+.p65w-admin .p65w-shopnav em{font-style:normal;color:#666}
+.p65w-admin .p65w-pdp{display:grid;grid-template-columns:45% 1fr;gap:22px;padding:20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px}
+.p65w-admin .p65w-pdp--one{display:block}
+.p65w-admin .p65w-gallery{background:#F5EADB;border-radius:10px;aspect-ratio:4/5;overflow:hidden}
+.p65w-admin .p65w-gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.p65w-admin .p65w-pdp h3{font:500 27px/1.15 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0 0 6px;color:#1b1b1b}
+.p65w-admin .p65w-price{font-size:19px;margin-bottom:10px}
+.p65w-admin .p65w-desc{color:#555;font-size:14px;margin:0 0 14px}
+.p65w-admin .p65w-pdp a{color:inherit}
+.p65w-admin .p65w-pending{border:2px dashed #d9c9b4;border-radius:10px;padding:12px;color:#8a2512;font-family:"P65W Hanken",sans-serif;font-size:14px;font-weight:600;margin:0 0 1.2em}
+.p65w-admin .p65w-buy{display:flex;gap:8px;margin:0 0 1.2em}
+.p65w-admin .p65w-qty{width:52px;border:1px solid #ccc;border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:sans-serif}
+.p65w-admin .p65w-add{background:#1b1b1b;color:#fff;padding:11px 22px;border-radius:4px;font:600 14px sans-serif}
+.p65w-admin .p65w-more-row{padding:0 20px 20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.p65w-admin .p65w-more-row>b{display:block;font-size:16px;margin-bottom:10px}
+.p65w-admin .p65w-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.p65w-admin .p65w-cards>div{font-size:13px;min-width:0}
+.p65w-admin .p65w-cards img.p{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:#F5EADB;display:block;margin-bottom:6px}
+.p65w-admin .p65w-cards em{display:block;font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p65w-admin .p65w-source{display:flex;justify-content:space-between;gap:10px;margin-top:12px;color:#fff;font-size:13px;font-weight:600}
+.p65w-admin .p65w-dialog{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.p65w-admin .p65w-wallhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.p65w-admin .p65w-wallhead h2{margin:0}
+.p65w-admin .p65w-count{font-weight:700;color:var(--soft)}
+.p65w-admin .p65w-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.p65w-admin .p65w-card>.p65w-wall{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.p65w-admin .p65w-tile{background:#FBF1E6;border-radius:14px;padding:8px 9px 9px;position:relative;min-width:0}
+.p65w-admin .p65w-tile img.p{width:100%;aspect-ratio:1;object-fit:cover;border-radius:9px;display:block;margin-bottom:6px;background:#fff}
+.p65w-admin .p65w-tile em{display:block;font:600 13px/1.25 "P65W Hanken",sans-serif;font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.p65w-admin .p65w-tile-sym{position:absolute;top:12px;right:12px;width:26px;height:auto;color:#1b1b1b;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+.p65w-admin .p65w-tile.out{background:#F4EFF2}
+.p65w-admin .p65w-tile.out img.p{filter:grayscale(1) opacity(.5)}
+.p65w-admin .p65w-tile.out em{color:var(--soft)}
+.p65w-admin .p65w-tile.none{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
+.p65w-admin .p65w-tile.none small{display:block;font-weight:700;font-size:12px;color:#C8452A;margin-top:2px}
+.p65w-admin .p65w-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:12px 0 0;font-size:13px;color:var(--soft)}
+.p65w-admin .p65w-legend-sym{width:18px;height:auto;color:var(--ink)}
+.p65w-admin .p65w-key{display:inline-block;width:14px;height:14px;border-radius:4px;margin-left:8px}
+.p65w-admin .p65w-key.none{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
+.p65w-admin .p65w-key.out{background:#ddd5d9}
+.p65w-admin .p65w-presets{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.p65w-admin .p65w-presets span{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px;border:1.5px solid var(--line);border-radius:12px;font-weight:600;font-size:13px;cursor:pointer;background:var(--field);text-align:center}
+.p65w-admin .p65w-presets input:checked+span{border-color:var(--terra);background:#FFF3EC}
+.p65w-admin .p65w-mini{display:block;width:100%;height:26px;color:var(--ink);padding:0;margin:0}
+.p65w-admin .p65w-mini.p65w--outline{border:2px solid currentColor;border-radius:6px}
+.p65w-admin .p65w-mini.p65w--tint{background:color-mix(in srgb,currentColor 12%,transparent);border-radius:8px}
+.p65w-admin .p65w-mini.p65w--rule{border-top:3px solid currentColor;border-bottom:1px solid currentColor}
+.p65w-admin .p65w-demo[hidden]{display:none}
+.p65w-admin .p65w-help dl{margin:0;display:grid;gap:18px}
+.p65w-admin .p65w-help dt{font:700 18px "P65W Bricolage",sans-serif;margin-bottom:4px}
+.p65w-admin .p65w-help dd{margin:0;max-width:760px;font-size:15px}
+.p65w-admin .p65w-sources{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.p65w-admin .p65w-sources a{display:inline-block;background:var(--clay);color:var(--ink);text-decoration:none;border-radius:999px;padding:5px 12px;font-weight:600;font-size:14px}
+.p65w-admin .p65w-pro{background:linear-gradient(160deg,#2b231b,#201A14);color:var(--cream);border:0;max-width:820px}
+.p65w-admin .p65w-pro h2{color:#fff;font-size:34px}
+.p65w-admin .p65w-pro-line{font-size:17px;color:#e6d9c6;margin:0 0 18px}
+.p65w-admin .p65w-pro ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:10px}
+.p65w-admin .p65w-pro li{padding-left:28px;position:relative;font-size:15px}
+.p65w-admin .p65w-pro li::before{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--terra)}
+.p65w-admin .p65w-pro li b{color:#fff}
+.p65w-admin .p65w-price-line{font-weight:700;color:#fff;font-size:16px}
+.p65w-admin .p65w-confirm{max-width:620px}
+.p65w-admin [data-show][hidden]{display:none!important}
+@media (max-width:1100px){.p65w-admin .p65w-grid{grid-template-columns:minmax(0,1fr)}.p65w-admin .p65w-side{position:static;order:-1}}
+@media (max-width:782px){
+.p65w-admin .p65w-tabs{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}.p65w-admin .p65w-tabs a{white-space:nowrap}
+.p65w-admin{margin-left:-10px}
+.p65w-admin .p65w-page{padding:20px 14px 30px}
+.p65w-admin h1{font-size:38px}
+.p65w-admin .p65w-stage{border-radius:22px;padding:16px}
+.p65w-admin .p65w-pdp{display:block}
+.p65w-admin .p65w-gallery{aspect-ratio:16/10;margin-bottom:14px}
+.p65w-admin .p65w-cards{grid-template-columns:repeat(2,1fr)}
+.p65w-admin .p65w-wall{grid-template-columns:repeat(3,1fr)}
+.p65w-admin .p65w-wcard{flex-direction:column;align-items:stretch}
+.p65w-admin .p65w-stats .p65w-btn{margin-left:0}
+.p65w-admin .p65w-presets{grid-template-columns:1fr 1fr 1fr}
+}

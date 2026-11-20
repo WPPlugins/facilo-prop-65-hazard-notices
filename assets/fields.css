@@ -1,0 +1,10 @@
+.p65w-f .p65w-f-mode label{float:none;width:auto;margin:0;font-weight:600}
+.p65w-f .p65w-f-mode .description{display:block;margin:4px 0 0 24px}
+.p65w-f-list{margin:4px 12px 12px 186px;max-height:220px;overflow:auto}
+.form-field .p65w-f-list,td .p65w-f-list{margin:4px 0}
+.p65w-f-list li{margin:0 0 6px}
+.p65w-f-note{color:#646970;font-size:12px;margin:8px 12px 12px!important}
+.p65w-col{display:inline-flex;gap:4px;align-items:center;font-weight:600}
+.p65w-col-sym{width:16px;height:14px}
+.column-p65w{width:70px}
+@media (max-width:782px){.p65w-f-list{margin-left:12px}}

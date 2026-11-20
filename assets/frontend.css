@@ -1,0 +1,24 @@
+/* Prop 65 Warnings: storefront panel. Colours and font come from the theme. */
+.p65w{--p65w-fg:currentColor;--p65w-bg:color-mix(in srgb,currentColor 5%,transparent);--p65w-bd:currentColor;--p65w-bw:2px;--p65w-r:10px;--p65w-pad:.8em 1em;--p65w-sym:2.2em;--p65w-fs:inherit;--p65w-ac:currentColor;box-sizing:border-box;margin:0 0 1.2em;padding:var(--p65w-pad);color:var(--p65w-fg);background:var(--p65w-bg);border:var(--p65w-bw) solid var(--p65w-bd);border-radius:var(--p65w-r);font-size:var(--p65w-fs);line-height:1.45;text-align:start;max-width:100%;clear:both}
+.p65w--large{--p65w-fs:1.08em;--p65w-sym:2.5em}
+.p65w--tint{--p65w-bg:color-mix(in srgb,currentColor 7%,transparent);--p65w-bw:0;--p65w-r:14px}
+.p65w--rule{--p65w-bg:transparent;--p65w-bw:0;--p65w-r:0;--p65w-pad:.8em 0;border-top:3px solid var(--p65w-bd);border-bottom:1px solid var(--p65w-bd)}
+.p65w-item{display:flex;gap:.75em;align-items:flex-start}
+.p65w-item+.p65w-item{margin-top:.8em;padding-top:.8em;border-top:1px solid color-mix(in srgb,var(--p65w-fg) 22%,transparent)}
+.p65w .p65w-sym{flex:0 0 var(--p65w-sym);width:var(--p65w-sym);height:auto;min-height:1.1em;margin-top:.1em;display:block}
+.p65w-text{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.p65w-text p{margin:0;color:inherit;font-size:inherit;line-height:inherit}
+.p65w-text p+p{margin-top:.45em}
+.p65w-signal{font-weight:700;text-transform:uppercase}
+.p65w a{color:var(--p65w-ac);text-decoration:underline}
+.p65w-linkwrap{margin:0 0 1em}
+.p65w-linkwrap--grid{margin:.35em 0 .5em;font-size:.85em}
+.p65w-link{display:inline-flex;align-items:center;gap:.35em;font-weight:700;color:inherit;text-decoration:underline;text-transform:uppercase}
+.p65w-link .p65w-sym{width:1.35em;height:auto;flex:none}
+.p65w-dialog{max-width:min(36rem,calc(100vw - 2rem));padding:1.2em;border:0;border-radius:14px;color:#1d1d1d;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.p65w-dialog::backdrop{background:rgba(0,0,0,.5)}
+.p65w-dialog .p65w{margin:0}
+.p65w-dialog:target{display:block;position:static;margin:0 0 1em;box-shadow:none;border:1px solid}
+.p65w-close-row{margin:.8em 0 0;text-align:end}
+.p65w-close{font-weight:700;color:inherit}
+.p65w-item--nosym{display:block}
