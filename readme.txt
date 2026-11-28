@@ -2,11 +2,11 @@
 Contributors: facilo
 Tags: prop 65, proposition 65, california, product warning, woocommerce
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 9.0
 WC tested up to: 11.2
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -19,6 +19,12 @@ Selling into California from WooCommerce? Put the Prop 65 warning on the right p
 You choose the products or categories. The plugin writes the California Prop 65 warning from the wording in the regulation and shows it before the sale: on the product page, or behind a clearly marked WARNING link. It's built for online sellers who need a Prop 65 website warning without paying a developer to add one.
 
 This plugin is a display tool. It doesn't tell you which products need a warning, it isn't legal advice, and it can't promise any legal result. Those decisions stay with you and your lawyer.
+
+= How it works, in 3 steps =
+
+1. Install it on your WooCommerce shop, open WooCommerce > Prop 65 Warnings and click Add a warning.
+2. Pick the hazard and name the chemical, and the warning is written for you. Then choose the categories or products it applies to.
+3. On the Display tab, choose the full warning on the product page or a WARNING link. Open one of those products to check it.
 
 = What you get =
 
@@ -44,6 +50,8 @@ Pro is a separate paid plugin for shops that want a record and less manual work,
 * **The official chemical list, built in.**
 * **Warnings per variation.**
 * **See which products still use the old short form** ahead of 2028.
+
+[Prop 65 Warnings Pro](https://checkout.freemius.com/plugin/44793/plan/78946/) gives you a record for every order, California-only warning boxes and bulk updates, as a separate plugin you add to this one.
 
 == Frequently Asked Questions ==
 
@@ -95,6 +103,9 @@ Your warnings and which products they apply to. Nothing about your customers.
 4. Show the full warning or a WARNING link
 
 == Changelog ==
+
+= 1.0.2 =
+* Added the plugin's page and a link to Pro in the readme. Nothing changes in your shop.
 
 = 1.0.1 =
 * New name: Facilo Prop 65 Hazard Notices for WooCommerce.

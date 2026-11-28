@@ -1,8 +1,9 @@
 <?php
 /**
  * Plugin Name:       Facilo Prop 65 Hazard Notices for WooCommerce
+ * Plugin URI:        https://facilo.es/proyectos/prop-65-warnings/
  * Description:       Shows California's Proposition 65 warning on the right products, in the official wording, before the sale.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -19,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'P65W_VERSION', '1.0.1' );
+define( 'P65W_VERSION', '1.0.2' );
 define( 'P65W_FILE', __FILE__ );
 define( 'P65W_DIR', plugin_dir_path( __FILE__ ) );
 define( 'P65W_URL', plugin_dir_url( __FILE__ ) );
